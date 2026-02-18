@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mountvernontreeco.com/sitemap.xml
